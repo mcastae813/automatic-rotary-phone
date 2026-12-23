@@ -1,3 +1,19 @@
+# ClassRoom Guardian
+
+Hackathon project: a Microsoft Power Platform solution for recording
+school incidents and following them up. This repository holds the
+unpacked solution (`solutions/ClassroomGuardian`):
+
+- `entities/`, `entityrelationships/`: Dataverse tables for students,
+  parents, teachers, school administrators and incidents, and the links
+  between them.
+- `canvasapps/`: the incident management canvas app.
+- `appmodules/`, `appmodulesitemaps/`: model-driven app and site maps
+  (behaviour trends, incident filter).
+- `modernflows/`: a cloud flow that runs on Dataverse changes, calls an
+  AI Builder custom prompt and updates the record.
+- `msdyn_plans/`: the plan documents with sample data.
+
 # Setup instructions
 
 1-Import the solution
